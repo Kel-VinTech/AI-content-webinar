@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Webinar: Learn AI Content Creation</title>
+<meta name="description" content="Build your AI-powered brand, create compelling content and attract clients.">
+<meta name="theme-color" content="#7a1f35">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1069273422843819');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1069273422843819&ev=PageView&noscript=1" alt=""></noscript>
+
+<style>
+:root {
+  --bg: #fdf6f3;        /* warm cream */
+  --blush: #f8e4e4;     /* soft pink panels */
+  --ink: #141114;       /* headline + body */
+  --muted: #4d4247;
+  --wine: #7a1f35;      /* brand burgundy */
+  --wine-dark: #4f0f20;
+  --on-wine: #ffffff;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 2rem;
+}
+.tag {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--wine), var(--wine-dark));
+  color: var(--on-wine);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  margin: 0 0 1.1rem;
+}
+h1 {
+  font-size: clamp(2.1rem, 9vw, 2.9rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+  margin: 0 0 1rem;
+}
+h1 span { color: var(--wine); display: block; }
+.sub { font-size: 1.2rem; color: var(--muted); margin: 0 0 1rem; }
+.script {
+  font-family: "Segoe Script", "Brush Script MT", "Snell Roundhand", cursive;
+  font-size: 1.5rem;
+  color: var(--wine);
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.35rem;
+  display: inline-block;
+  border-bottom: 2px solid var(--wine);
+  border-radius: 0 0 60% 0;
+}
+ul.learn { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.learn li { position: relative; padding-left: 2rem; margin-bottom: 0.9rem; }
+.learn li::before {
+  content: ""; position: absolute; left: 0; top: 0.4em;
+  width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--wine);
+}
+.learn li::after {
+  content: ""; position: absolute; left: 0.37rem; top: calc(0.4em + 0.2rem);
+  width: 0.3rem; height: 0.5rem; border: solid #fff; border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.topics {
+  list-style: none; margin: 0 0 2rem; padding: 1rem;
+  background: var(--blush); border-radius: 1rem;
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+}
+.topics li {
+  font-size: 0.95rem; font-weight: 600; color: var(--wine-dark);
+  background: var(--bg); border-radius: 999px; padding: 0.4rem 0.85rem;
+}
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+  width: 100%;
+  padding: 1.15rem 1rem;
+  background: linear-gradient(90deg, var(--wine), var(--wine-dark));
+  color: var(--on-wine);
+  font-size: 1.2rem; font-weight: 700; text-align: center; text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 4px 0 rgba(0,0,0,.2);
+  -webkit-tap-highlight-color: transparent;
+}
+.btn svg { width: 1.3rem; height: 1.3rem; flex: none; }
+.btn:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,.2); }
+.btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.note { text-align: center; color: var(--muted); font-size: 1rem; margin: 0.9rem 0 0; }
+footer {
+  background: linear-gradient(135deg, var(--wine), var(--wine-dark));
+  color: #f6e6e9;
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 1.5rem 1.25rem 2rem;
+  border-radius: 1.75rem 1.75rem 0 0;
+}
+footer p { margin: 0 0 0.4rem; }
+footer a { color: #fff; }
+footer .tagline {
+  font-family: "Segoe Script", "Brush Script MT", "Snell Roundhand", cursive;
+  font-size: 1.15rem; color: #fff; margin-bottom: 0.9rem;
+}
+#debug {
+  display: none; margin-top: 1.5rem; padding: 1rem; background: #fff;
+  border: 2px dashed var(--wine); border-radius: 0.6rem;
+  font: 0.9rem/1.5 ui-monospace, Menlo, Consolas, monospace; word-break: break-all;
+}
+@media (prefers-reduced-motion: reduce) { .btn:active { transform: none; } }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Free webinar</span>
+  <h1>Free Webinar: <span>Learn AI Content Creation</span></h1>
+  <p class="sub">Build your AI-powered brand, create compelling content and attract clients.</p>
+  <p class="script">Learn. Create. Earn.</p>
+
+  <ul class="learn">
+    <li>How to create compelling content with AI tools</li>
+    <li>How to build your own AI influencer and brand</li>
+    <li>How to attract clients and run ads</li>
+  </ul>
+
+  <ul class="topics" aria-label="Topics covered">
+    <li>AI Content Creation</li>
+    <li>Build Your AI Influencer</li>
+    <li>Client Acquisition</li>
+    <li>Run Ads &amp; Get Paying Clients</li>
+    <li>Free AI Tools &amp; Resources</li>
+  </ul>
+
+  <!-- Works as a normal link if JavaScript is off. Replace with your default link. -->
+  <a id="join" class="btn" href="https://t.me/+zzTpS9xbK0QwNDI0">
+    Join the Free Telegram Group
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+  <p class="note">Join the group to get the free webinar link.</p>
+
+  <div id="debug" role="status"></div>
+</main>
+
+<footer>
+  <p class="tagline">Your Skills. Real Opportunities.</p>
+  <p>&copy; Kelvin Creatives &middot; <a href="[PRIVACY URL]">Privacy Policy</a></p>
+  <p>We are not affiliated with Facebook or Meta.</p>
+</footer>
+
+<script>
+(function () {
+  // ---------- EDIT HERE: Telegram group links by country code ----------
+  var TELEGRAM_LINKS = {
+    ke: "https://t.me/+j1o7BZrR-jUzM2Vk",
+    za: "https://t.me/+xJ1VWBErrQw1OWRk",
+    rw: "https://t.me/+GsycIZim2hE2ZGE8",
+    cm: "https://t.me/+jaU6GzGcn8E1Nzk0"
+  };
+  var DEFAULT_LINK = "https://t.me/+zzTpS9xbK0QwNDI0"; // used when c is missing or unknown
+  // ---------------------------------------------------------------------
+
+  var params = new URLSearchParams(window.location.search);
+  var raw = (params.get("c") || "").trim().toLowerCase();
+  var known = Object.prototype.hasOwnProperty.call(TELEGRAM_LINKS, raw);
+  var country = known ? raw : "unknown";
+  var link = known ? TELEGRAM_LINKS[raw] : DEFAULT_LINK;
+  var debug = params.get("debug") === "1";
+
+  var btn = document.getElementById("join");
+  btn.href = link;
+
+  if (debug) {
+    var box = document.getElementById("debug");
+    box.style.display = "block";
+    box.innerHTML = "<strong>DEBUG MODE</strong> (no redirect, no Lead event)<br>" +
+      "Country detected: <strong></strong><br>Telegram link: <strong></strong>";
+    var s = box.getElementsByTagName("strong");
+    s[1].textContent = country;
+    s[2].textContent = link;
+  }
+
+  var fired = false, redirected = false;
+
+  function go() {
+    if (redirected) return;
+    redirected = true;
+    window.location.assign(link); // same tab
+  }
+
+  btn.addEventListener("click", function (e) {
+    e.preventDefault();
+    if (debug) return;
+    if (fired) { go(); return; }   // double tap: no second Lead, still redirect
+    fired = true;
+
+    setTimeout(go, 400);           // fallback so a slow/blocked pixel never blocks
+
+    try {                          // redirect sooner once the Lead request completes
+      if (window.PerformanceObserver) {
+        var po = new PerformanceObserver(function (list) {
+          list.getEntries().forEach(function (en) {
+            if (/facebook\.com\/tr/.test(en.name) && /[?&]ev=Lead/.test(en.name)) {
+              po.disconnect();
+              go();
+            }
+          });
+        });
+        po.observe({ type: "resource", buffered: false });
+      }
+    } catch (err) {}
+
+    try {
+      if (typeof window.fbq === "function") {
+        window.fbq("track", "Lead", {
+          content_name: "Telegram Group Join",
+          content_category: country
+        });
+      }
+    } catch (err) {}
+  });
+})();
+</script>
+</body>
+</html>
